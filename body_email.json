@@ -1,0 +1,10 @@
+{
+  "cnpj": "09117117000124",
+  "nome": "Projeto Teste",
+  "pessoa": "Operador",
+  "produtos": [
+    { "nome": "Valvula 1" },
+    { "nome": "Valvula 2" }
+  ],
+  "to": "samuel.tarif@gmail.com"
+}

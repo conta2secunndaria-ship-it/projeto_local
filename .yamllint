@@ -1,0 +1,125 @@
+extends: default
+
+rules:
+  line-length:
+    max: 120
+    level: warning
+  
+  indentation:
+    spaces: 2
+    indent-sequences: true
+    check-multi-line-strings: false
+  
+  comments:
+    min-spaces-from-content: 1
+  
+  document-start:
+    present: false
+  
+  truthy:
+    allowed-values: ['true', 'false', 'on', 'off']
+  
+  brackets:
+    min-spaces-inside: 0
+    max-spaces-inside: 1
+  
+  braces:
+    min-spaces-inside: 0
+    max-spaces-inside: 1
+  
+  commas:
+    max-spaces-before: 0
+    min-spaces-after: 1
+  
+  colons:
+    max-spaces-before: 0
+    min-spaces-after: 1
+  
+  dashes:
+    max-spaces-before: 0
+    max-spaces-after: 1
+  
+  dots:
+    max-spaces-before: 0
+    max-spaces-after: 0
+  
+  question-marks:
+    max-spaces-before: 0
+    max-spaces-after: 1
+  
+  exclamation-marks:
+    max-spaces-before: 0
+    max-spaces-after: 1
+  
+  hash:
+    min-spaces-before: 1
+  
+  percent:
+    max-spaces-before: 0
+    max-spaces-after: 0
+  
+  quotes:
+    quote-type: single
+    check-keys: false
+  
+  anchors:
+    max-length: 128
+  
+  key-duplicates:
+    check-in-block-mappings: true
+    check-in-flow-mappings: true
+  
+  key-ordering:
+    check-keys: false
+  
+  octal-values:
+    forbid-implicit-octal: true
+    forbid-explicit-octal: true
+  
+  trailing-spaces:
+    level: error
+  
+  empty-lines:
+    max: 2
+    max-start: 0
+    max-end: 1
+  
+  empty-values:
+    forbid-in-block-mappings: true
+    forbid-in-flow-mappings: true
+  
+  hyphens:
+    max-spaces-after: 1
+  
+  indentation:
+    spaces: 2
+    indent-sequences: true
+    check-multi-line-strings: false
+  
+  key-duplicates:
+    check-in-block-mappings: true
+    check-in-flow-mappings: true
+  
+  line-length:
+    max: 120
+    level: warning
+  
+  new-line-at-end-of-file:
+    present: true
+  
+  new-lines:
+    type: unix
+  
+  octal-values:
+    forbid-implicit-octal: true
+    forbid-explicit-octal: true
+  
+  quoted-strings:
+    quote-type: single
+    check-keys: false
+  
+  trailing-spaces:
+    level: error
+  
+  truthy:
+    allowed-values: ['true', 'false', 'on', 'off']

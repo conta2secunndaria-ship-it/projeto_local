@@ -1,0 +1,47 @@
+ase 1 — Diagnóstico das imagens (net::ERR_NAME_NOT_RESOLVED)
+
+Objetivo: identificar por que as src das imagens são strings como FFFFFF?text=TP-3051 e corrigir.
+
+Passos:
+
+No DevTools → Elements, encontre um <img> que falhou. Veja o atributo src.
+
+Abrir a src em nova aba — você verá a URL completa ou about:blank/erro.
+
+Procurar no código onde a src é construída:
+
+Abra main.js/app.js e busque por .src = ou img.setAttribute('src',.
+
+Busque por 'FFFFFF?text=' ou placeholder no repo.
+
+Comandos úteis:
+
+# procurar no projeto
+grep -R "FFFFFF?text" -n .
+grep -R "placeholder.com" -n .
+grep -R "drawImage" -n backend || true
+
+
+Possíveis correções:
+
+Substituir construção inválida por:
+
+img.src = product.image ? `/media/products/${product.image}` : `https://via.placeholder.com/300/FFFFFF?text=${encodeURIComponent(product.id || product.name)}`;
+
+
+Adicionar fallback onerror:
+
+<img src="..." onerror="this.onerror=null;this.src='/media/products/default.jpg'">
+
+
+O que esperar:
+
+Após correção, imagens carregam sem ERR_NAME_NOT_RESOLVED.
+
+Console limpa os erros relacionados.
+
+Próximo passo:
+
+Se imagens forem servidas por backend (MinIO), testar URL direta com curl:
+
+curl -I http://localhost:9000/bucket/logo.png

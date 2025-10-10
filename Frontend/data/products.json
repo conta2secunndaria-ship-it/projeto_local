@@ -1,0 +1,468 @@
+{
+  "company": {
+    "name": "QUALITEC COMERCIO E SERVICOS DE INSTRUMENTOS DE MEDICAO LTDA",
+    "tradeName": "QUALITEC - INSTRUMENTOS DE MEDICAO",
+    "cnpj": "09.117.117/0001-24",
+    "address": "Rua Fazenda Monte Alegre, 367, Jaraguá, São Paulo-SP",
+    "phone": "(11) 3902-3032",
+    "email": "vendas@qualitecinstrumentos.com.br"
+  },
+  "categories": [
+    "TRANSMISSORES DE PRESSÃO",
+    "MANÔMETROS",
+    "VÁLVULAS GLOBO",
+    "VÁLVULAS CRIOGÊNICAS",
+    "REGULADORES",
+    "ANEL ORING",
+    "PARAFUSOS"
+  ],
+  "products": [
+    {
+      "id": "TP-3051",
+      "name": "TP-3051 Transmissor de Pressão Diferencial",
+      "category": "TRANSMISSORES DE PRESSÃO",
+      "manufacturer": "Rosemount",
+      "image": "https://via.placeholder.com/300x200/1E3A8A/FFFFFF?text=TP-3051",
+      "description": "Transmissor de pressão diferencial com célula capacitiva e protocolo HART",
+      "filters": {
+        "part_number": "TP-3051CD",
+        "fabricante": "Rosemount",
+        "tipo_medicao": "Pressão Diferencial",
+        "sinal_saida": "4-20mA + HART",
+        "faixa_trabalho": "0 a 2.068 kPa",
+        "material_diafragma": "Aço Inoxidável 316L",
+        "pressao_estatica_admissivel": "42 MPa",
+        "conexao_processo": "1/2 NPT",
+        "vedacoes_contato_fluido": "Viton",
+        "funcoes_adicionais": "Indicador Local",
+        "suporte_montagem": "Tubo 2\"",
+        "partes_conexao_processo": "Aço Inox 316L",
+        "display": "LCD"
+      }
+    },
+    {
+      "id": "TP-3051A",
+      "name": "TP-3051A Transmissor de Pressão Absoluta",
+      "category": "TRANSMISSORES DE PRESSÃO",
+      "manufacturer": "Rosemount",
+      "image": "https://via.placeholder.com/300x200/1E3A8A/FFFFFF?text=TP-3051A",
+      "description": "Transmissor de pressão absoluta para medição de vácuo e baixas pressões",
+      "filters": {
+        "part_number": "TP-3051A2",
+        "fabricante": "Rosemount",
+        "tipo_medicao": "Pressão Absoluta",
+        "sinal_saida": "4-20mA + HART",
+        "faixa_trabalho": "0 a 37,4 kPa abs",
+        "material_diafragma": "Hastelloy C",
+        "pressao_estatica_admissivel": "20 MPa",
+        "conexao_processo": "1/4 NPT",
+        "vedacoes_contato_fluido": "PTFE",
+        "funcoes_adicionais": "Comunicação Digital",
+        "suporte_montagem": "Painel",
+        "partes_conexao_processo": "Aço Inox 316L",
+        "display": "Sem Display"
+      }
+    },
+    {
+      "id": "TP-266",
+      "name": "TP-266 Transmissor Pressão Absoluta Sanitário",
+      "category": "TRANSMISSORES DE PRESSÃO",
+      "manufacturer": "Endress+Hauser",
+      "image": "https://via.placeholder.com/300x200/1E3A8A/FFFFFF?text=TP-266",
+      "description": "Transmissor sanitário com selo flush para indústria alimentícia",
+      "filters": {
+        "part_number": "TP-266SH",
+        "fabricante": "Endress+Hauser",
+        "tipo_medicao": "Pressão Absoluta",
+        "sinal_saida": "4-20mA + HART",
+        "faixa_trabalho": "0 a 10 bar",
+        "material_diafragma": "Aço Inox 316L",
+        "pressao_estatica_admissivel": "40 MPa",
+        "conexao_processo": "Tri-Clamp 2\"",
+        "vedacoes_contato_fluido": "EPDM",
+        "funcoes_adicionais": "Certificação 3A",
+        "suporte_montagem": "Fixação Direta",
+        "partes_conexao_processo": "Aço Inox 316L Polido",
+        "display": "LCD Backlight"
+      }
+    },
+    {
+      "id": "MN-100",
+      "name": "MN-100 Manômetro Glicerina 100mm",
+      "category": "MANÔMETROS",
+      "manufacturer": "WIKA",
+      "image": "https://via.placeholder.com/300x200/1E3A8A/FFFFFF?text=MN-100",
+      "description": "Manômetro com glicerina para aplicações com vibração",
+      "filters": {
+        "part_number": "MN-100-G",
+        "fabricante": "WIKA",
+        "tipo_medicao": "Pressão Manométrica",
+        "diametro_nominal": "100mm",
+        "posicao_montagem": "Inferior",
+        "conexao_instrumento": "1/2 BSP",
+        "material_invocorpo": "Aço Inoxidável 316",
+        "material_internos": "Bronze",
+        "visor": "Vidro",
+        "classe_exatidao": "1.6",
+        "unidade_leitura": "bar",
+        "faixa_trabalho": "0 a 10 bar",
+        "enchimento_glicerina": "Sim",
+        "certificados": "INMETRO",
+        "tubo_sifao": "Não",
+        "selo_diafragma": "Não",
+        "contato_eletrico": "Não",
+        "valvula_isolamento": "Não"
+      }
+    },
+    {
+      "id": "MN-150",
+      "name": "MN-150 Manômetro Digital 150mm",
+      "category": "MANÔMETROS",
+      "manufacturer": "Ashcroft",
+      "image": "https://via.placeholder.com/300x200/1E3A8A/FFFFFF?text=MN-150",
+      "description": "Manômetro digital de alta precisão com display LCD",
+      "filters": {
+        "part_number": "MN-150-D",
+        "fabricante": "Ashcroft",
+        "tipo_medicao": "Pressão Absoluta",
+        "diametro_nominal": "150mm",
+        "posicao_montagem": "Inferior",
+        "conexao_instrumento": "1/4 NPT",
+        "material_invocorpo": "ABS + Aço Inox 316",
+        "material_internos": "Sensor Piezoelétrico",
+        "visor": "LCD 5 dígitos",
+        "classe_exatidao": "0.25",
+        "unidade_leitura": "bar/psi/kPa/MPa",
+        "faixa_trabalho": "0 a 100 bar",
+        "enchimento_glicerina": "Não Aplicável",
+        "certificados": "Certificado de Calibração",
+        "tubo_sifao": "Não",
+        "selo_diafragma": "Opcional",
+        "contato_eletrico": "Não",
+        "valvula_isolamento": "Não"
+      }
+    },
+    {
+      "id": "MN-63",
+      "name": "MN-63 Manômetro Compacto 63mm",
+      "category": "MANÔMETROS",
+      "manufacturer": "WIKA",
+      
+      "image": "https://via.placeholder.com/300x200/1E3A8A/FFFFFF?text=MN-63",
+      "description": "Manômetro compacto econômico para aplicações gerais",
+      "filters": {
+        "part_number": "MN-63-S",
+        "fabricante": "WIKA",
+        "tipo_medicao": "Pressão Manométrica",
+        "diametro_nominal": "63mm",
+        "posicao_montagem": "Inferior",
+        "conexao_instrumento": "1/4 BSP",
+        "material_invocorpo": "Latão Cromado",
+        "material_internos": "Bronze",
+        "visor": "Acrílico",
+        "classe_exatidao": "2.5",
+        "unidade_leitura": "bar",
+        "faixa_trabalho": "0 a 16 bar",
+        "enchimento_glicerina": "Não",
+        "certificados": "Padrão",
+        "tubo_sifao": "Não",
+        "selo_diafragma": "Não",
+        "contato_eletrico": "Não",
+        "valvula_isolamento": "Não"
+      }
+    },
+    {
+      "id": "VG-2000",
+      "name": "VG-2000 Válvula Globo 2 Vias DN50",
+      "category": "VÁLVULAS GLOBO",
+      "manufacturer": "Fisher",
+      "image": "https://via.placeholder.com/300x200/1E3A8A/FFFFFF?text=VG-2000",
+      "description": "Válvula globo de controle com atuador pneumático",
+      "filters": {
+        "vias": "2 Vias",
+        "tipo_construcao": "Corpo Único",
+        "classe_pressao": "Class 150",
+        "diametro_nominal": "DN 50 (2\")",
+        "tipo_conexoes": "Flangeado ANSI",
+        "material_corpo": "Aço Carbono WCB",
+        "material_castelo": "Aço Carbono",
+        "material_obturador": "Aço Inox 316",
+        "tipo_assento": "Metal Duro",
+        "tipo_atuador": "Pneumático Diafragma",
+        "valvula_solenóide": "Não",
+        "valvula_reguladora_pressao": "Não",
+        "limitador_curso": "Sim",
+        "posicionador": "Eletropneumático"
+      }
+    },
+    {
+      "id": "VG-3000",
+      "name": "VG-3000 Válvula Globo 3 Vias DN25",
+      "category": "VÁLVULAS GLOBO",
+      "manufacturer": "Samson",
+      "image": "https://via.placeholder.com/300x200/1E3A8A/FFFFFF?text=VG-3000",
+      "description": "Válvula globo 3 vias para mistura ou desvio",
+      "filters": {
+        "vias": "3 Vias",
+        "tipo_construcao": "Corpo Único",
+        "classe_pressao": "PN 40",
+        "diametro_nominal": "DN 25 (1\")",
+        "tipo_conexoes": "Rosca NPT",
+        "material_corpo": "Aço Inox 316",
+        "material_castelo": "Aço Inox 316",
+        "material_obturador": "PTFE",
+        "tipo_assento": "Soft Seat",
+        "tipo_atuador": "Pneumático Pistão",
+        "valvula_solenóide": "Sim",
+        "valvula_reguladora_pressao": "Sim",
+        "limitador_curso": "Sim",
+        "posicionador": "Smart Positioner"
+      }
+    },
+    {
+      "id": "VC-100",
+      "name": "VC-100 Válvula Criogênica DN20",
+      "category": "VÁLVULAS CRIOGÊNICAS",
+      "manufacturer": "Velan",
+      "image": "https://via.placeholder.com/300x200/1E3A8A/FFFFFF?text=VC-100",
+      "description": "Válvula especial para aplicações criogênicas -196°C",
+      "filters": {
+        "vias": "2 Vias",
+        "tipo_construcao": "Corpo Alongado",
+        "classe_pressao": "Class 300",
+        "diametro_nominal": "DN 20 (3/4\")",
+        "tipo_conexoes": "Flangeado ANSI",
+        "material_corpo": "Aço Inox 316L",
+        "material_castelo": "Aço Inox 316L Alongado",
+        "material_obturador": "Aço Inox 316L",
+        "tipo_assento": "Metal-Metal",
+        "tipo_atuador": null
+      }
+    },
+    {
+      "id": "VC-200",
+      "name": "VC-200 Válvula Criogênica DN50",
+      "category": "VÁLVULAS CRIOGÊNICAS",
+      "manufacturer": "Bonney Forge",
+      "image": "https://via.placeholder.com/300x200/1E3A8A/FFFFFF?text=VC-200",
+      "description": "Válvula criogênica de alto desempenho para LNG",
+      "filters": {
+        "vias": "2 Vias",
+        "tipo_construcao": "Corpo Alongado Extended Bonnet",
+        "classe_pressao": "Class 600",
+        "diametro_nominal": "DN 50 (2\")",
+        "tipo_conexoes": "Flangeado ANSI RF",
+        "material_corpo": "Aço Inox 304L",
+        "material_castelo": "Aço Inox 304L",
+        "material_obturador": "Aço Inox 316L",
+        "tipo_assento": "Stellite",
+        "tipo_atuador": null
+      }
+    },
+    {
+      "id": "REG-2000",
+      "name": "REG-2000 Regulador Pressão Diafragma",
+      "category": "REGULADORES",
+      "manufacturer": "Tescom",
+      "image": "https://via.placeholder.com/300x200/1E3A8A/FFFFFF?text=REG-2000",
+      "description": "Regulador de pressão tipo diafragma para gases",
+      "filters": {}
+    },
+    {
+      "id": "REG-5000",
+      "name": "REG-5000 Regulador Pressão Alta Pureza",
+      "category": "REGULADORES",
+      "manufacturer": "Swagelok",
+      "image": "https://via.placeholder.com/300x200/1E3A8A/FFFFFF?text=REG-5000",
+      "description": "Regulador de precisão para aplicações de alta pureza",
+      "filters": {}
+    },
+    {
+      "id": "REG-1000",
+      "name": "REG-1000 Regulador Pressão Compacto",
+      "category": "REGULADORES",
+      "manufacturer": "Fairchild",
+      "image": "https://via.placeholder.com/300x200/1E3A8A/FFFFFF?text=REG-1000",
+      "description": "Regulador compacto para ar comprimido",
+      "filters": {}
+    },
+    {
+      "id": "ORING-100",
+      "name": "ORING-100 Anel O-Ring Viton 10x2mm",
+      "category": "ANEL ORING",
+      "manufacturer": "Parker",
+      "image": "https://via.placeholder.com/300x200/1E3A8A/FFFFFF?text=ORING",
+      "description": "Anel de vedação O-Ring em Viton",
+      "filters": {
+        "diametro_interno": "10mm",
+        "secao": "2mm",
+        "material": "Viton"
+      }
+    },
+    {
+      "id": "ORING-200",
+      "name": "ORING-200 Anel O-Ring NBR 20x3mm",
+      "category": "ANEL ORING",
+      "manufacturer": "Parker",
+      "image": "https://via.placeholder.com/300x200/1E3A8A/FFFFFF?text=ORING",
+      "description": "Anel de vedação O-Ring em Borracha Nitrílica",
+      "filters": {
+        "diametro_interno": "20mm",
+        "secao": "3mm",
+        "material": "NBR"
+      }
+    },
+    {
+      "id": "ORING-300",
+      "name": "ORING-300 Anel O-Ring EPDM 30x4mm",
+      "category": "ANEL ORING",
+      "manufacturer": "NOK",
+      "image": "https://via.placeholder.com/300x200/1E3A8A/FFFFFF?text=ORING",
+      "description": "Anel de vedação O-Ring em EPDM para vapor",
+      "filters": {
+        "diametro_interno": "30mm",
+        "secao": "4mm",
+        "material": "EPDM"
+      }
+    },
+    {
+      "id": "PAR-M8X25",
+      "name": "PAR-M8X25 Parafuso Sextavado M8x25",
+      "category": "PARAFUSOS",
+      "manufacturer": "DIN",
+      "image": "https://via.placeholder.com/300x200/1E3A8A/FFFFFF?text=PARAFUSO",
+      "description": "Parafuso sextavado aço inox A2",
+      "filters": {
+        "cabeca": "Sextavada",
+        "comprimento": "25mm",
+        "rosca": "M8",
+        "material": "Aço Inox A2",
+        "diametro": "8mm"
+      }
+    },
+    {
+      "id": "PAR-M10X30",
+      "name": "PAR-M10X30 Parafuso Allen M10x30",
+      "category": "PARAFUSOS",
+      "manufacturer": "ISO",
+      "image": "https://via.placeholder.com/300x200/1E3A8A/FFFFFF?text=PARAFUSO",
+      "description": "Parafuso Allen sextavado interno aço 8.8",
+      "filters": {
+        "cabeca": "Allen (Sextavado Interno)",
+        "comprimento": "30mm",
+        "rosca": "M10",
+        "material": "Aço Carbono 8.8",
+        "diametro": "10mm"
+      }
+    },
+    {
+      "id": "PAR-M12X40",
+      "name": "PAR-M12X40 Parafuso Francês M12x40",
+      "category": "PARAFUSOS",
+      "manufacturer": "DIN",
+      "image": "https://via.placeholder.com/300x200/1E3A8A/FFFFFF?text=PARAFUSO",
+      "description": "Parafuso cabeça cilíndrica com fenda",
+      "filters": {
+        "cabeca": "Cilíndrica com Fenda",
+        "comprimento": "40mm",
+        "rosca": "M12",
+        "material": "Aço Inox A4",
+        "diametro": "12mm"
+      }
+    },
+    {
+      "id": "PAR-M6X20",
+      "name": "PAR-M6X20 Parafuso Phillips M6x20",
+      "category": "PARAFUSOS",
+      "manufacturer": "ISO",
+      "image": "https://via.placeholder.com/300x200/1E3A8A/FFFFFF?text=PARAFUSO",
+      "description": "Parafuso cabeça panela Phillips",
+      "filters": {
+        "cabeca": "Panela Phillips",
+        "comprimento": "20mm",
+        "rosca": "M6",
+        "material": "Aço Carbono Zincado",
+        "diametro": "6mm"
+      }
+    },
+    {
+      "id": "MN-160",
+      "name": "MN-160 Manômetro Alta Pressão 160mm",
+      "category": "MANÔMETROS",
+      "manufacturer": "Bourdon",
+      
+      "image": "https://via.placeholder.com/300x200/1E3A8A/FFFFFF?text=MN-160",
+      "description": "Manômetro para alta pressão até 600 bar",
+      "filters": {
+        "part_number": "MN-160-HP",
+        "fabricante": "Bourdon",
+        "tipo_medicao": "Pressão Manométrica",
+        "diametro_nominal": "160mm",
+        "posicao_montagem": "Posterior",
+        "conexao_instrumento": "1/2 NPT",
+        "material_invocorpo": "Aço Inox 316",
+        "material_internos": "Aço Inox 17-4PH",
+        "visor": "Vidro de Segurança",
+        "classe_exatidao": "1.0",
+        "unidade_leitura": "bar",
+        "faixa_trabalho": "0 a 600 bar",
+        "enchimento_glicerina": "Sim",
+        "certificados": "ASME B40.100",
+        "tubo_sifao": "Sim",
+        "selo_diafragma": "Opcional",
+        "contato_eletrico": "Opcional",
+        "valvula_isolamento": "Sim"
+      }
+    },
+    {
+      "id": "VG-1000",
+      "name": "VG-1000 Válvula Globo Miniatura DN15",
+      "category": "VÁLVULAS GLOBO",
+      "manufacturer": "Kitz",
+      
+      "image": "https://via.placeholder.com/300x200/1E3A8A/FFFFFF?text=VG-1000",
+      "description": "Válvula globo miniatura para instrumentação",
+      "filters": {
+        "vias": "2 Vias",
+        "tipo_construcao": "Corpo Compacto",
+        "classe_pressao": "PN 16",
+        "diametro_nominal": "DN 15 (1/2\")",
+        "tipo_conexoes": "Rosca BSP",
+        "material_corpo": "Latão Forjado",
+        "material_castelo": "Latão",
+        "material_obturador": "PTFE",
+        "tipo_assento": "Soft Seat",
+        "tipo_atuador": "Manual",
+        "valvula_solenóide": "Não",
+        "valvula_reguladora_pressao": "Não",
+        "limitador_curso": "Não",
+        "posicionador": "Não Aplicável"
+      }
+    },
+    {
+      "id": "TP-420",
+      "name": "TP-420 Transmissor Pressão Hidrostática",
+      "category": "TRANSMISSORES DE PRESSÃO",
+      "manufacturer": "Siemens",
+      
+      "image": "https://via.placeholder.com/300x200/1E3A8A/FFFFFF?text=TP-420",
+      "description": "Transmissor para medição de nível por pressão hidrostática",
+      "filters": {
+        "part_number": "TP-420-H",
+        "fabricante": "Siemens",
+        "tipo_medicao": "Pressão Relativa",
+        "sinal_saida": "4-20mA",
+        "faixa_trabalho": "0 a 100 mH2O",
+        "material_diafragma": "Cerâmica Al2O3",
+        "pressao_estatica_admissivel": "10 MPa",
+        "conexao_processo": "G1/2",
+        "vedacoes_contato_fluido": "FKM",
+        "funcoes_adicionais": "Compensação Temperatura",
+        "suporte_montagem": "Flange",
+        "partes_conexao_processo": "Aço Inox 1.4404",
+        "display": "Sem Display"
+      }
+    }
+  ]
+}
+

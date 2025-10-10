@@ -1,0 +1,124 @@
+Fase 3 — Debug de api.js / tratamento de erro no frontend
+
+Objetivo: tornar mensagens de erro no frontend úteis e evitar falhas silenciosas.
+
+Passos:
+
+Abra src/services/api.js e modifique a função request para logar o body e a resposta:
+
+async function request(path, opts = {}) {
+  const res = await fetch(API_BASE + path, opts);
+  const text = await res.text();
+  let json;
+  try { json = JSON.parse(text); } catch(e) { json = null; }
+  if (!res.ok) {
+    console.error('API ERROR', path, opts, 'STATUS', res.status, 'BODY', text);
+    throw new Error(json?.error || json?.message || text || res.statusText);
+  }
+  return json;
+}
+
+
+Teste as funções que chamam a API (gerar PDF, enviar email). Veja console com detalhes.
+
+Correções:
+
+Mostrar details de validação para usuário:
+
+try {
+  await api.post('/api/history', payload);
+} catch (err) {
+  showToast('Erro: ' + err.message);
+}
+
+
+O que esperar:
+
+Console com resposta detalhada do servidor.
+
+Frontend exibe mensagem clara (ex.: "Faltando campo CNPJ").
+
+Fase 4 — Verificação do fluxo de geração de PDF (end-to-end)
+
+Objetivo: confirmar que a geração do PDF usa campos esperados pelo backend e que o PDF contém logo etc.
+
+Passos:
+
+Validar payload que chama POST /api/proposal/pdf (ou /api/history que gera PDF) — inspecionar Request Payload.
+
+Reproduzir via curl (como fase 2) para isolar.
+
+Verificar backend: se função generate_proposal_pdf espera campos em produtos[x].filters, ajustar frontend para enviar similar:
+
+// mapeamento exemplo:
+const produtosPayload = cart.map(item => ({
+  id: item.id,
+  name: item.name,
+  quantity: item.qty,
+  filters: item.filters || {}
+}));
+
+
+Gerar PDF manualmente no backend (python REPL) usando dados de exemplo e salvar:
+
+from app import generate_proposal_pdf
+pdf_bytes = generate_proposal_pdf('09.117.117/0001-24','Cliente','Fulano', produtos_example)
+open('out.pdf','wb').write(pdf_bytes)
+
+
+O que observar:
+
+Logo aparece? (ver Fase Logo)
+
+Formatação e quebras de página OK?
+
+Arquivo salvo em backend/generated/ (se implementado)
+
+Correções:
+
+Ajustar mapeamento no frontend.
+
+Ajustar generate_proposal_pdf para aceitar keys alternativas (já fiz versões resilientes).
+Fase 5 — Testes e validação
+
+Objetivo: garantir que correções resolvem problemas e não introduzem novos.
+
+Checklist:
+
+ Imagens carregam (sem ERR_NAME_NOT_RESOLVED).
+
+ POST /api/history retorna 201 e corpo JSON com id.
+
+ POST /api/proposal/pdf retorna bytes ou URL válida.
+
+ Geração do PDF inclui logo e dados do cliente corretamente.
+
+ Envio de email retorna 200 (ou tarefa enfileirada com task id).
+
+ Console sem erros novos.
+
+Teste manual recomendado:
+
+Fluxo completo: login → adicionar 2 produtos → gerar PDF → enviar email → checar histórico.
+
+Automatizar testes:
+
+Adicionar 2–3 testes com pytest (backend) e testes simples de integração com curl scripts.
+
+Fase 6 — Prevenção / melhorias (após resolver)
+
+Objetivo: evitar regressões e facilitar debugging futuro.
+
+Ações:
+
+Validação client-side: bloquear geração se faltam campos obrigatórios.
+
+Melhorar logs backend: incluir payload e detalhes de validação (sem dados sensíveis).
+
+Fallbacks de imagem e CDN/local hosting consistente.
+
+Documentação: schema JSON esperado por endpoints (/docs ou README).
+
+Monitoramento: adicionar Sentry / logging centralizado para erros 500/400.
+
+Adicionar health checks e test endpoints.

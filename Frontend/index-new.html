@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Qualitec - Instrumentos de Medição</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="header__content">
+                <div class="header__brand">
+                    <h1 class="brand-title">
+                        <img src="logo.png" alt="QUALITEC" class="brand-logo">
+                    </h1>
+                    <p class="brand-subtitle">Instrumentos de Medição</p>
+                </div>
+                <nav class="header__nav" style="display: none;">
+                    <button class="nav-btn" id="catalogoBtn">Catálogo</button>
+                    <button class="nav-btn" id="carrinhoBtn">
+                        Carrinho (<span id="carrinhoCount">0</span>)
+                    </button>
+                    <button class="nav-btn" id="historicoBtn">Histórico</button>
+                    <button class="nav-btn" id="logoutBtn">Sair</button>
+                </nav>
+                <div class="user-info" id="userInfo" style="display: none;">
+                    <span id="userName"></span>
+                    <small id="userCnpj"></small>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main class="main">
+        <div class="container">
+            <!-- Login Section -->
+            <section class="login-section" id="loginSection">
+                <div class="login-card">
+                    <h2>Acesso ao Catálogo</h2>
+                    <p class="login-subtitle">Digite seus dados para acessar nossos produtos</p>
+                    <form id="loginForm" class="login-form">
+                        <div class="form-group">
+                            <label for="cnpj" class="form-label">CNPJ</label>
+                            <input 
+                                type="text" 
+                                id="cnpj" 
+                                class="form-control" 
+                                placeholder="00.000.000/0000-00" 
+                                maxlength="18"
+                                required
+                            >
+                        </div>
+                        <div class="form-group">
+                            <label for="nomeUser" class="form-label">Nome da Pessoa</label>
+                            <input 
+                                type="text" 
+                                id="nomeUser" 
+                                class="form-control" 
+                                placeholder="Seu nome completo" 
+                                required
+                            >
+                        </div>
+                        <button type="submit" class="btn btn--primary btn--full-width">Entrar</button>
+                    </form>
+                </div>
+            </section>
+
+            <!-- Catalog Section -->
+            <section class="catalog-section hidden" id="catalogSection">
+                <div class="catalog-layout">
+                    <!-- Sidebar Filters -->
+                    <aside class="filters-sidebar">
+                        <h3>Filtros</h3>
+                        
+                        <div class="filter-group">
+                            <h4>Categoria</h4>
+                            <div id="categoryFilters"></div>
+                        </div>
+                        
+                        <!-- Dynamic filters will be injected here by JavaScript -->
+                        
+                        <button class="btn btn--secondary btn--full-width" id="clearFilters">
+                            Limpar Filtros
+                        </button>
+                    </aside>
+
+                    <!-- Products Grid -->
+                    <div class="products-content">
+                        <div class="products-header">
+                            <h2>Nossos Produtos</h2>
+                            <div class="search-bar">
+                                <input 
+                                    type="text" 
+                                    id="searchInput" 
+                                    class="form-control" 
+                                    placeholder="Buscar produtos..."
+                                >
+                            </div>
+                        </div>
+                        <div class="products-grid" id="productsGrid"></div>
+                        <!-- Pagination will be injected here -->
+                    </div>
+                </div>
+            </section>
+
+            <!-- Cart Section -->
+            <section class="cart-section hidden" id="cartSection">
+                <div class="cart-content">
+                    <h2>Carrinho de Compras</h2>
+                    <div class="cart-items" id="cartItems"></div>
+                    <div class="cart-actions">
+                        <div class="form-group">
+                            <label for="proposalName" class="form-label">Nome da Proposta</label>
+                            <input 
+                                type="text" 
+                                id="proposalName" 
+                                class="form-control" 
+                                placeholder="Ex: Projeto Linha 1 - Janeiro 2025"
+                            >
+                        </div>
+                        <div class="cart-buttons">
+                            <button class="btn btn--primary" id="downloadPdfBtn">
+                                Download PDF
+                            </button>
+                            <button class="btn btn--secondary" id="sendEmailBtn">
+                                Enviar por Email
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- History Section -->
+            <section class="history-section hidden" id="historySection">
+                <div class="history-content">
+                    <div class="history-header">
+                        <h2>Histórico de Propostas</h2>
+                        <div class="search-bar">
+                            <input 
+                                type="text" 
+                                id="historySearch" 
+                                class="form-control" 
+                                placeholder="Buscar propostas..."
+                            >
+                        </div>
+                    </div>
+                    <div class="history-controls" style="display:flex; gap:12px; align-items:center; margin-bottom:16px;">
+                        <select id="historyActionFilter" class="form-control" style="max-width:200px;">
+                            <option value="">Todas ações</option>
+                            <option value="download">Download</option>
+                            <option value="email">Email</option>
+                        </select>
+                        <input type="date" id="historyFrom" class="form-control" style="max-width:180px;">
+                        <input type="date" id="historyTo" class="form-control" style="max-width:180px;">
+                    </div>
+                    <div class="history-list" id="historyList"></div>
+                    <!-- Pagination will be injected by JavaScript -->
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <!-- Product Details Modal -->
+    <div class="modal hidden" id="productModal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3 id="modalTitle"></h3>
+                <button class="modal-close" id="closeModal">&times;</button>
+            </div>
+            <div class="modal-body" id="modalBody"></div>
+            <div class="modal-footer">
+                <button class="btn btn--secondary" id="closeModalBtn">Fechar</button>
+                <button class="btn btn--primary" id="addToCartFromModal">Adicionar ao Carrinho</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Email Confirmation Modal -->
+    <div class="modal hidden" id="emailModal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3>Enviar Proposta por Email</h3>
+                <button class="modal-close" id="closeEmailModal">&times;</button>
+            </div>
+            <div class="modal-body">
+                <div class="form-group">
+                    <label for="emailTo" class="form-label">E-mail de destino</label>
+                    <input 
+                        type="email" 
+                        id="emailTo" 
+                        class="form-control" 
+                        placeholder="cliente@empresa.com" 
+                        required
+                    >
+                </div>
+                <p style="margin-top:8px;">Confirme o envio da proposta para o e-mail informado.</p>
+            </div>
+            <div class="modal-footer">
+                <button class="btn btn--secondary" id="cancelEmail">Cancelar</button>
+                <button class="btn btn--primary" id="confirmEmail">Confirmar Envio</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>QUALITEC - INSTRUMENTOS DE MEDIÇÃO</h4>
+                    <p>CNPJ: 09.117.117/0001-24</p>
+                    <p>Rua Fazenda Monte Alegre, 367</p>
+                    <p>Jaraguá, São Paulo-SP</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Contato</h4>
+                    <p>Telefone: (11) 3902-3032</p>
+                    <p>Email: vendas@qualitecinstrumentos.com.br</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Toast Notification -->
+    <div class="toast hidden" id="toast">
+        <span id="toastMessage"></span>
+    </div>
+
+    <!-- Main Application Script (ES Module) -->
+    <script type="module" src="./src/main.js"></script>
+</body>
+</html>
+

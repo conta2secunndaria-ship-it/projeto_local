@@ -1,0 +1,15 @@
+Fase 0 — Preparação (rápido, 5–10 min)
+
+Objetivo: garantir ambiente para debugar sem confusão.
+
+Abra DevTools (Chrome: F12) → Aba Network e Console.
+
+Abra terminal com acesso aos containers ou servidor backend.
+
+Tenha um editor pronto para alterar main.js, api.js e app.py.
+
+Verificações iniciais:
+
+Frontend acessível: http://localhost:8080 (ou porta Nginx).
+
+Backend acessível: http://localhost:5000/ → abra http://localhost:5000/_routes se existir.

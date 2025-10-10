@@ -1,0 +1,41 @@
+# Global owners
+* @qualitec-team
+
+# Backend code
+/backend/ @qualitec-team @backend-team
+
+# Frontend code
+/Frontend/ @qualitec-team @frontend-team
+
+# Docker configuration
+Dockerfile @qualitec-team @devops-team
+docker-compose*.yml @qualitec-team @devops-team
+.dockerignore @qualitec-team @devops-team
+
+# CI/CD
+/.github/ @qualitec-team @devops-team
+
+# Documentation
+*.md @qualitec-team @docs-team
+README.md @qualitec-team
+
+# Configuration files
+*.yml @qualitec-team @devops-team
+*.yaml @qualitec-team @devops-team
+*.json @qualitec-team @devops-team
+*.ini @qualitec-team @devops-team
+*.conf @qualitec-team @devops-team
+
+# Environment files
+.env* @qualitec-team @devops-team
+env.example @qualitec-team @devops-team
+
+# Database
+/migrations/ @qualitec-team @backend-team
+*.sql @qualitec-team @backend-team
+
+# Tests
+/tests/ @qualitec-team @backend-team
+
+# Scripts
+/scripts/ @qualitec-team @devops-team

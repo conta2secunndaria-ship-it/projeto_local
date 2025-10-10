@@ -1,0 +1,69 @@
+Fase 2 — Diagnóstico do 400 / Validation error em /api/history
+
+Objetivo: descobrir qual campo do payload causa o 400 e ajustar frontend ou backend.
+
+Passos:
+
+No DevTools → Network, clique no request POST /api/history e veja:
+
+Request Payload (JSON enviado)
+
+Response (mensagem de erro do servidor)
+
+Se Response for JSON com details — leia os campos faltantes.
+
+Se Response vazio, inspecione logs do backend:
+
+# se docker-compose
+docker-compose logs backend --tail 200
+
+# se processo local
+# ver terminal onde Flask está rodando
+
+
+Reproduzir a requisição com curl (para isolar frontend):
+
+curl -v -X POST http://localhost:5000/api/history \
+  -H "Content-Type: application/json" \
+  -d '{"cnpj":"09.117.117/0001-24","nome":"Cliente X","pessoa":"Fulano","produtos":[{"id":"TP-3051","quantity":2,"price":3580.0}] }'
+
+
+Observe resposta/HTTP status.
+
+Conferir esquema de validação do backend (no Flask): encontre onde valida history (ex.: schemas.py, routes):
+
+grep -R "history" -n backend
+
+
+Possíveis causas:
+
+produtos não é array
+
+Campos obrigatórios faltando (cnpj, nome, produtos)
+
+Formatos inválidos (CNPJ sem máscara ou com caracteres a mais)
+
+Header Content-Type faltando
+
+Correções:
+
+No frontend, garantir payload padrão:
+
+const payload = {
+  cnpj: currentUser.cnpj,
+  nome: currentUser.name,
+  pessoa: currentUser.contact,
+  produtos: cart.map(item => ({ id: item.id, quantity: item.qtd || 1, price: item.price }))
+};
+await api.post('/api/history', payload);
+
+
+No backend, melhorar mensagem de erro (retornar JSON com details) e aceitar variações menores.
+
+O que esperar:
+
+Após correção payload/backend, /api/history retorna 200/201 com JSON (registro criado).
+
+Próximo passo:
+
+Testar geração de PDF e envio de email com payload válido.

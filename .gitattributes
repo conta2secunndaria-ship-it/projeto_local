@@ -1,0 +1,59 @@
+# Arquivos de texto
+*.txt text
+*.md text
+*.json text
+*.yml text
+*.yaml text
+*.xml text
+*.html text
+*.css text
+*.js text
+*.py text
+*.sh text
+*.bat text
+*.sql text
+*.ini text
+*.conf text
+
+# Arquivos binários
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.ico binary
+*.pdf binary
+*.zip binary
+*.tar binary
+*.gz binary
+
+# Arquivos específicos do projeto
+*.log -text
+*.tmp -text
+*.temp -text
+.env -text
+cookies.txt -text
+
+# Configuração de line endings
+*.py text eol=lf
+*.js text eol=lf
+*.html text eol=lf
+*.css text eol=lf
+*.json text eol=lf
+*.yml text eol=lf
+*.yaml text eol=lf
+*.md text eol=lf
+*.sh text eol=lf
+*.bat text eol=crlf
+
+# Arquivos que devem ser tratados como texto mesmo com extensão binária
+*.sql text
+*.csv text
+*.tsv text
+
+# Arquivos que devem ser ignorados pelo Git LFS (se usado)
+*.pdf filter=lfs diff=lfs merge=lfs -text
+*.png filter=lfs diff=lfs merge=lfs -text
+*.jpg filter=lfs diff=lfs merge=lfs -text
+*.jpeg filter=lfs diff=lfs merge=lfs -text
+*.gif filter=lfs diff=lfs merge=lfs -text
+*.ico filter=lfs diff=lfs merge=lfs -text
