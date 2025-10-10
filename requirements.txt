@@ -2,7 +2,7 @@ Flask==3.0.0
 flask-cors==4.0.0
 mysql-connector-python==9.0.0
 python-dotenv==1.0.1
-reportlab==4.2.5
+reportlab==4.4.4
 
 # Authentication & Security
 PyJWT==2.8.0
